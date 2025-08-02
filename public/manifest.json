@@ -1,0 +1,23 @@
+{
+    "dir" : "ltr",
+    "lang" : "Spanish; Castilian",
+    "name": "Servicios Grupo Espumados",
+    "scope" : "/",
+    "display": "fullscreen",
+    "start_url": "/",
+    "short_name": "SGE",
+    "theme_color": "#f36c2d",
+    "description": "Servicios Grupo Espumados",
+    "orientation" : "any",
+    "background_color": "#f36c2d",
+    "related_applications" : "",
+    "prefer_related_applications" : "false",
+    "generated" : "undefined",
+    "icons": [
+        {
+            "src": "logo_logo.png",
+            "sizes": "144x144",
+            "type": "image/png"
+        }
+    ]
+}

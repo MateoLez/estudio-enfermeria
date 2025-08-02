@@ -1,0 +1,648 @@
+/*!
+
+ =========================================================
+ * Atlantis Bootstrap Dashboard (Bootstrap 4)
+ =========================================================
+
+ * Product Page: http://www.themekita.com/
+ * Copyright 2018 Theme Kita (http://www.themekita.com/)
+
+ =========================================================
+
+ * The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+[Table of contents]
+
+* Background
+* Typography
+* Layouts
+   + Body & Wrapper
+   + Main Header
+   + Sidebar
+* Layouts Color
+* Components
+   + Breadcrumbs
+   + Cards
+     - Card Stats
+     - Card Task
+     - Card States
+     - Card Posts
+     - Card Pricing
+     - Card Annoucement
+     - Card Profile
+     - Accordion
+   + Inputs
+   + Tables
+   + Navbars
+   + Navsearch
+   + Badges
+   + Dropdowns
+   + Charts
+   + Alerts
+   + Buttons
+   + Navtabs
+   + Popovers
+   + Progress
+   + Paginations
+   + Sliders
+   + Modals
+   + Timeline
+   + Maps
+   + Invoice
+   + Messages
+   + Tasks
+   + Settings
+* Plugins
+   + jQueryUI
+   + jQuery Scrollbar
+   + Css Animate
+   + Full Calendar
+   + SweetAlert
+   + Datatables
+
+* Responsive
+
+# [Color codes]
+
+body-text-color: #575962
+white-color: #ffffff
+black-color: #191919
+transparent-bg : transparent
+default-color : #282a3c
+primary-color : #177dff
+secondary-color : #716aca
+info-color : #36a3f7
+success-color : #35cd3a
+warning-color : #ffa534
+danger-color : #f3545d
+
+-------------------------------------------------------------------*/
+
+@import "atlantis/variables";
+@import "atlantis/outlinefocus";
+@import "atlantis/typography";
+@import "atlantis/opacity";
+
+//layouts
+@import "atlantis/layouts";
+@import "atlantis/layouts-colors";
+
+//components
+@import "atlantis/components";
+
+//plugins
+@import "atlantis/plugins";
+
+//responsive
+@import "atlantis/responsive";
+
+//Background
+@import "atlantis/background";
+
+.dots-loading {
+    background-color: #00d87b;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+    position: absolute;
+}
+
+.page-link:hover {
+    color: $primary-color;
+}
+
+.dropdown-item.active,
+.dropdown-item:active {
+    color: inherit;
+    // text-decoration: none;
+    background-color: #ffffff00;
+}
+
+.dots-img {
+    width: 250px;
+    // position: absolute;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 2rem;
+}
+
+.dots-container {
+    padding: 0;
+    position: absolute;
+    text-align: center;
+    top: 40%;
+    width: 100%;
+}
+
+.dots {
+    animation: bounce 1.5s infinite linear;
+    background: #fff;
+    border-radius: 50%;
+    display: inline-block;
+    height: 20px;
+    text-align: center;
+    width: 20px;
+    margin: 2px;
+}
+
+.dots:nth-child(1) {
+    animation-delay: 0.2s;
+}
+
+.dots:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.dots:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+.dots:nth-child(4) {
+    animation-delay: 0.8s;
+}
+
+.dots:nth-child(5) {
+    animation-delay: 1s;
+}
+
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+
+    15% {
+        transform: translateY(-15px);
+    }
+
+    30% {
+        transform: translateY(0);
+    }
+}
+
+.selectDD {
+    height: min-content !important;
+    padding: 0px !important;
+}
+
+.pill-disabled {
+    color: #dc3545;
+}
+
+.hidden {
+    display: none;
+}
+
+.error {
+    width: 100%;
+    margin-top: 0.25rem;
+    font-size: 80%;
+    color: #dc3545;
+}
+
+.dp__main {
+    padding: 0;
+}
+
+.dp__theme_light {
+    --dp-border-color: #ffffff00;
+}
+
+.vs__dropdown-toggle {
+    border: none !important;
+}
+
+.vs--searchable .vs__dropdown-toggle {
+    border: white !important;
+}
+
+.b-card {
+    border: 1px solid #e0e0e0 !important;
+}
+
+.card-modal {
+    background-color: #f4f4f4;
+    margin-bottom: 1px;
+    border: 1px solid #cecece;
+}
+
+.label-checkbox {
+    font-weight: initial !important;
+}
+
+@media (min-width: 992px) {
+    .modal-lg-unique {
+        max-width: 90%;
+    }
+
+    .modal-xl {
+        max-width: 100%;
+    }
+}
+
+.table thead th {
+    border-bottom-width: 2px;
+    font-weight: 750;
+}
+
+.p-0 {
+    padding: 0 !important;
+}
+
+.p-1 {
+    padding: 0.25rem !important;
+}
+
+.p-2 {
+    padding: 0.5rem !important;
+}
+
+.p-3 {
+    padding: 1rem !important;
+}
+
+.p-4 {
+    padding: 1.5rem !important;
+}
+
+.p-5 {
+    padding: 3rem !important;
+}
+
+.p-6 {
+    padding: 4rem !important;
+}
+
+.p-7 {
+    padding: 6rem !important;
+}
+
+.p-8 {
+    padding: 8rem !important;
+}
+
+.p-9 {
+    padding: 10rem !important;
+}
+
+.p-10 {
+    padding: 12rem !important;
+}
+
+.p-11 {
+    padding: 14rem !important;
+}
+
+.p-12 {
+    padding: 16rem !important;
+}
+
+.px-0 {
+    padding-right: 0 !important;
+    padding-left: 0 !important;
+}
+
+.px-1 {
+    padding-right: 0.25rem !important;
+    padding-left: 0.25rem !important;
+}
+
+.px-2 {
+    padding-right: 0.5rem !important;
+    padding-left: 0.5rem !important;
+}
+
+.px-3 {
+    padding-right: 1rem !important;
+    padding-left: 1rem !important;
+}
+
+.px-4 {
+    padding-right: 1.5rem !important;
+    padding-left: 1.5rem !important;
+}
+
+.px-5 {
+    padding-right: 3rem !important;
+    padding-left: 3rem !important;
+}
+
+.px-6 {
+    padding-right: 4rem !important;
+    padding-left: 4rem !important;
+}
+
+.px-7 {
+    padding-right: 6rem !important;
+    padding-left: 6rem !important;
+}
+
+.px-8 {
+    padding-right: 8rem !important;
+    padding-left: 8rem !important;
+}
+
+.px-9 {
+    padding-right: 10rem !important;
+    padding-left: 10rem !important;
+}
+
+.px-10 {
+    padding-right: 12rem !important;
+    padding-left: 12rem !important;
+}
+
+.px-11 {
+    padding-right: 14rem !important;
+    padding-left: 14rem !important;
+}
+
+.px-12 {
+    padding-right: 16rem !important;
+    padding-left: 16rem !important;
+}
+
+.py-0 {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.py-1 {
+    padding-top: 0.25rem !important;
+    padding-bottom: 0.25rem !important;
+}
+
+.py-2 {
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+}
+
+.py-3 {
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+}
+
+.py-4 {
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+}
+
+.py-5 {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+}
+
+.py-6 {
+    padding-top: 4rem !important;
+    padding-bottom: 4rem !important;
+}
+
+.py-7 {
+    padding-top: 6rem !important;
+    padding-bottom: 6rem !important;
+}
+
+.py-8 {
+    padding-top: 8rem !important;
+    padding-bottom: 8rem !important;
+}
+
+.py-9 {
+    padding-top: 10rem !important;
+    padding-bottom: 10rem !important;
+}
+
+.py-10 {
+    padding-top: 12rem !important;
+    padding-bottom: 12rem !important;
+}
+
+.py-11 {
+    padding-top: 14rem !important;
+    padding-bottom: 14rem !important;
+}
+
+.py-12 {
+    padding-top: 16rem !important;
+    padding-bottom: 16rem !important;
+}
+
+.pt-0 {
+    padding-top: 0 !important;
+}
+
+.pt-1 {
+    padding-top: 0.25rem !important;
+}
+
+.pt-2 {
+    padding-top: 0.5rem !important;
+}
+
+.pt-3 {
+    padding-top: 1rem !important;
+}
+
+.pt-4 {
+    padding-top: 1.5rem !important;
+}
+
+.pt-5 {
+    padding-top: 3rem !important;
+}
+
+.pt-6 {
+    padding-top: 4rem !important;
+}
+
+.pt-7 {
+    padding-top: 6rem !important;
+}
+
+.pt-8 {
+    padding-top: 8rem !important;
+}
+
+.pt-9 {
+    padding-top: 10rem !important;
+}
+
+.pt-10 {
+    padding-top: 12rem !important;
+}
+
+.pt-11 {
+    padding-top: 14rem !important;
+}
+
+.pt-12 {
+    padding-top: 16rem !important;
+}
+
+.pe-0 {
+    padding-right: 0 !important;
+}
+
+.pe-1 {
+    padding-right: 0.25rem !important;
+}
+
+.pe-2 {
+    padding-right: 0.5rem !important;
+}
+
+.pe-3 {
+    padding-right: 1rem !important;
+}
+
+.pe-4 {
+    padding-right: 1.5rem !important;
+}
+
+.pe-5 {
+    padding-right: 3rem !important;
+}
+
+.pe-6 {
+    padding-right: 4rem !important;
+}
+
+.pe-7 {
+    padding-right: 6rem !important;
+}
+
+.pe-8 {
+    padding-right: 8rem !important;
+}
+
+.pe-9 {
+    padding-right: 10rem !important;
+}
+
+.pe-10 {
+    padding-right: 12rem !important;
+}
+
+.pe-11 {
+    padding-right: 14rem !important;
+}
+
+.pe-12 {
+    padding-right: 16rem !important;
+}
+
+.pb-0 {
+    padding-bottom: 0 !important;
+}
+
+.pb-1 {
+    padding-bottom: 0.25rem !important;
+}
+
+.pb-2 {
+    padding-bottom: 0.5rem !important;
+}
+
+.pb-3 {
+    padding-bottom: 1rem !important;
+}
+
+.pb-4 {
+    padding-bottom: 1.5rem !important;
+}
+
+.pb-5 {
+    padding-bottom: 3rem !important;
+}
+
+.pb-6 {
+    padding-bottom: 4rem !important;
+}
+
+.pb-7 {
+    padding-bottom: 6rem !important;
+}
+
+.pb-8 {
+    padding-bottom: 8rem !important;
+}
+
+.pb-9 {
+    padding-bottom: 10rem !important;
+}
+
+.pb-10 {
+    padding-bottom: 12rem !important;
+}
+
+.pb-11 {
+    padding-bottom: 14rem !important;
+}
+
+.pb-12 {
+    padding-bottom: 16rem !important;
+}
+
+.ps-0 {
+    padding-left: 0 !important;
+}
+
+.ps-1 {
+    padding-left: 0.25rem !important;
+}
+
+.ps-2 {
+    padding-left: 0.5rem !important;
+}
+
+.ps-3 {
+    padding-left: 1rem !important;
+}
+
+.ps-4 {
+    padding-left: 1.5rem !important;
+}
+
+.ps-5 {
+    padding-left: 3rem !important;
+}
+
+.ps-6 {
+    padding-left: 4rem !important;
+}
+
+.ps-7 {
+    padding-left: 6rem !important;
+}
+
+.ps-8 {
+    padding-left: 8rem !important;
+}
+
+.ps-9 {
+    padding-left: 10rem !important;
+}
+
+.ps-10 {
+    padding-left: 12rem !important;
+}
+
+.ps-11 {
+    padding-left: 14rem !important;
+}
+
+.ps-12 {
+    padding-left: 16rem !important;
+}
+
+.float-end {
+    float: right !important;
+}
+
+.vs {
+    padding: 2.9px 10px !important;
+}
+
+.nowrap-cell {
+    white-space: nowrap !important;
+}
